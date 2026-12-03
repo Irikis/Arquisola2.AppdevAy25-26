@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Arquisola_appdevay2627</string>
+    <string name="complab_2_workstation_readiness">CompLab 2 - Workstation Readiness</string>
+    <string name="pc_07_android_studio_sdk">PC-07 - Android Studio SDK</string>
+    <string name="issue_logged">Issue Logged</string>
+    <string name="note_emulator_slow_to_boot">Note: Emulator slow to boot</string>
+    <string name="inspect">Inspect</string>
+    <string name="share_status">Share Status</string>
+    <string name="switch_station">Switch Station</string>
+    <string name="call_lab_support">Call Lab Support</string>
+    <string name="inspect_station_pc_07">Inspect Station: PC-07</string>
+    <string name="describe_peripheral_emulator_or_network_issue">Describe peripheral, emulator, or network issue</string>
+    <string name="save_amp_return_status"><![CDATA[Save & Return Status]]></string>
+</resources>
