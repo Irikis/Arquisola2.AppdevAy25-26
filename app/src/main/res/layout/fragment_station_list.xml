@@ -24,43 +24,50 @@
         android:textColor="#A7A7AD"
         android:textSize="14sp" />
 
-    <LinearLayout
+    <HorizontalScrollView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="horizontal"
         android:layout_marginTop="22dp"
-        android:layout_marginBottom="18dp">
+        android:layout_marginBottom="18dp"
+        android:fillViewport="false"
+        android:scrollbars="none">
 
-        <Button
-            android:id="@+id/btnFilterAll"
+        <LinearLayout
             android:layout_width="wrap_content"
-            android:layout_height="42dp"
-            android:text="All"
-            android:textAllCaps="false"
-            android:textColor="#211D2A"
-            android:backgroundTint="#D0B5FF"
-            android:minWidth="76dp" />
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
 
-        <Button
-            android:id="@+id/btnFilterNeedsCheck"
-            android:layout_width="wrap_content"
-            android:layout_height="42dp"
-            android:layout_marginStart="10dp"
-            android:text="Needs Check"
-            android:textAllCaps="false"
-            android:textColor="#211D2A"
-            android:backgroundTint="#D0B5FF" />
+            <Button
+                android:id="@+id/btnFilterAll"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:minWidth="76dp"
+                android:text="All"
+                android:textAllCaps="false"
+                android:textColor="#211D2A"
+                android:backgroundTint="#D0B5FF" />
 
-        <Button
-            android:id="@+id/btnFilterIssues"
-            android:layout_width="wrap_content"
-            android:layout_height="42dp"
-            android:layout_marginStart="10dp"
-            android:text="Issues"
-            android:textAllCaps="false"
-            android:textColor="#211D2A"
-            android:backgroundTint="#D0B5FF" />
-    </LinearLayout>
+            <Button
+                android:id="@+id/btnFilterNeedsCheck"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginStart="10dp"
+                android:text="Needs Check"
+                android:textAllCaps="false"
+                android:textColor="#211D2A"
+                android:backgroundTint="#D0B5FF" />
+
+            <Button
+                android:id="@+id/btnFilterIssues"
+                android:layout_width="wrap_content"
+                android:layout_height="42dp"
+                android:layout_marginStart="10dp"
+                android:text="Issues"
+                android:textAllCaps="false"
+                android:textColor="#211D2A"
+                android:backgroundTint="#D0B5FF" />
+        </LinearLayout>
+    </HorizontalScrollView>
 
     <TextView
         android:layout_width="match_parent"
@@ -89,4 +96,33 @@
         android:gravity="center"
         android:padding="24dp"
         android:visibility="gone" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginTop="12dp">
+
+        <Button
+            android:id="@+id/btnShareReport"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="6dp"
+            android:text="Share Report"
+            android:textAllCaps="false"
+            android:textColor="#211D2A"
+            android:backgroundTint="#D0B5FF" />
+
+        <Button
+            android:id="@+id/btnSupport"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:layout_marginStart="6dp"
+            android:text="Call Lab Support"
+            android:textAllCaps="false"
+            android:textColor="#211D2A"
+            android:backgroundTint="#D0B5FF" />
+    </LinearLayout>
 </LinearLayout>
