@@ -59,7 +59,7 @@
         android:layout_width="match_parent"
         android:layout_height="52dp"
         android:layout_marginTop="28dp"
-        android:text="Save & Return"
+        android:text="Save &amp; Return"
         android:textAllCaps="false"
         android:textColor="#211D2A"
         android:backgroundTint="#D0B5FF" />
